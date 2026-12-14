@@ -1,0 +1,90 @@
+
+======================================================================
+训练 p63  (context=0.5001 instance=271)
+======================================================================
+$ D:\Anaconda\python.exe train_siamrpn.py --context 0.5001 --instance_sz 271 --tag p63 --out C:/temp_siambag_ckpt/p63 --init ./pretrained/siamrpn/model.pth --epochs 1 --iters_per_epoch 600 --batch_size 8 --lr 0.0005 --weight_decay 0.0005 --seed 0 --num_workers 6 --load_groups 2
+
+======================================================================
+训练 p67  (context=0.4480 instance=279)
+======================================================================
+$ D:\Anaconda\python.exe train_siamrpn.py --context 0.448 --instance_sz 279 --tag p67 --out C:/temp_siambag_ckpt/p67 --init ./pretrained/siamrpn/model.pth --epochs 1 --iters_per_epoch 600 --batch_size 8 --lr 0.0005 --weight_decay 0.0005 --seed 0 --num_workers 6 --load_groups 2
+
+======================================================================
+训练 p78  (context=0.3183 instance=303)
+======================================================================
+$ D:\Anaconda\python.exe train_siamrpn.py --context 0.3183 --instance_sz 303 --tag p78 --out C:/temp_siambag_ckpt/p78 --init ./pretrained/siamrpn/model.pth --epochs 1 --iters_per_epoch 600 --batch_size 8 --lr 0.0005 --weight_decay 0.0005 --seed 0 --num_workers 6 --load_groups 2
+
+参与评测的权重: ['W0', 'p63', 'p67', 'p78']
+
+--- W0 @ p63 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5001 --instance_sz 271 --net ./pretrained/siamrpn/model.pth --tag gt_W0_at_p63 --overwrite
+    W0 @ p63 : Succ=0.7506 err=3.37
+
+--- W0 @ p67 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.448 --instance_sz 279 --net ./pretrained/siamrpn/model.pth --tag gt_W0_at_p67 --overwrite
+    W0 @ p67 : Succ=0.7727 err=3.03
+
+--- W0 @ p78 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.3183 --instance_sz 303 --net ./pretrained/siamrpn/model.pth --tag gt_W0_at_p78 --overwrite
+    W0 @ p78 : Succ=0.3699 err=7.10
+
+--- p63 @ p63 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5001 --instance_sz 271 --net C:/temp_siambag_ckpt/p63/best.pth --tag gt_p63_at_p63 --overwrite
+    p63 @ p63 : Succ=0.6101 err=11.83
+
+--- p63 @ p67 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.448 --instance_sz 279 --net C:/temp_siambag_ckpt/p63/best.pth --tag gt_p63_at_p67 --overwrite
+    p63 @ p67 : Succ=0.6168 err=11.64
+
+--- p63 @ p78 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.3183 --instance_sz 303 --net C:/temp_siambag_ckpt/p63/best.pth --tag gt_p63_at_p78 --overwrite
+    p63 @ p78 : Succ=0.2079 err=13.36
+
+--- p67 @ p63 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5001 --instance_sz 271 --net C:/temp_siambag_ckpt/p67/best.pth --tag gt_p67_at_p63 --overwrite
+    p67 @ p63 : Succ=0.6100 err=11.84
+
+--- p67 @ p67 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.448 --instance_sz 279 --net C:/temp_siambag_ckpt/p67/best.pth --tag gt_p67_at_p67 --overwrite
+    p67 @ p67 : Succ=0.6356 err=10.72
+
+--- p67 @ p78 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.3183 --instance_sz 303 --net C:/temp_siambag_ckpt/p67/best.pth --tag gt_p67_at_p78 --overwrite
+    p67 @ p78 : Succ=0.2335 err=19.70
+
+--- p78 @ p63 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5001 --instance_sz 271 --net C:/temp_siambag_ckpt/p78/best.pth --tag gt_p78_at_p63 --overwrite
+    p78 @ p63 : Succ=0.5687 err=12.80
+
+--- p78 @ p67 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.448 --instance_sz 279 --net C:/temp_siambag_ckpt/p78/best.pth --tag gt_p78_at_p67 --overwrite
+    p78 @ p67 : Succ=0.6295 err=10.84
+
+--- p78 @ p78 ---
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.3183 --instance_sz 303 --net C:/temp_siambag_ckpt/p78/best.pth --tag gt_p78_at_p78 --overwrite
+    p78 @ p78 : Succ=0.2292 err=17.91
+
+# 几何迁移矩阵：几何匹配能否移动峰顶
+
+评测：coke,car3,board,trucker，每序列 100 帧；权重为全参微调 600 iter / lr 5e-4 / seed 0
+
+## Success（对角线=权重与几何匹配）
+
+| 权重 \ 评测几何 | p63 (P=63.5) | p67 (P=67.0) | p78 (P=77.6) |
+|---|---|---|---|
+| W0 | 0.7506 | 0.7727 | 0.3699 |
+| p63 | **0.6101** | 0.6168 | 0.2079 |
+| p67 | 0.6100 | **0.6356** | 0.2335 |
+| p78 | 0.5687 | 0.6295 | **0.2292** |
+
+## 判定
+
+- p63：匹配 0.6101 vs 不匹配(评 p63) 0.6101 → 差值 **+0.0000**
+- p67：匹配 0.6356 vs 不匹配(评 p63) 0.6100 → 差值 **+0.0256**
+- p78：匹配 0.2292 vs 不匹配(评 p63) 0.5687 → 差值 **-0.3395**
+- 原始权重 p63 基准：**0.7506**
+- p63 匹配训练后 vs 原始基准：**-0.1405**
+- p67 匹配训练后 vs 原始基准：**-0.1150**
+- p78 匹配训练后 vs 原始基准：**-0.5214**
+
+已写出 experiments/grid/transfer.md / .json

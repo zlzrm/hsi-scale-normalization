@@ -1,0 +1,57 @@
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.8848 --instance_sz 231 --tag al_p46 --overwrite
+    p46 ins=231 P=45.85 N_cell=5.73 Succ=0.1099 err=61.06
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5001 --instance_sz 271 --tag al_p63 --overwrite
+    p63 ins=271 P=63.49 N_cell=7.94 Succ=0.7506 err=3.37
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.448 --instance_sz 279 --tag al_p67 --overwrite
+    p67 ins=279 P=66.98 N_cell=8.37 Succ=0.7727 err=3.03
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.4007 --instance_sz 287 --tag al_p70 --overwrite
+    p70 ins=287 P=70.50 N_cell=8.81 Succ=0.7499 err=3.43
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.357 --instance_sz 295 --tag al_p74 --overwrite
+    p74 ins=295 P=74.10 N_cell=9.26 Succ=0.5251 err=6.05
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.3183 --instance_sz 303 --tag al_p78 --overwrite
+    p78 ins=303 P=77.60 N_cell=9.70 Succ=0.3699 err=7.10
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.1668 --instance_sz 343 --tag al_p95 --overwrite
+    p95 ins=343 P=95.23 N_cell=11.90 Succ=0.1859 err=7.88
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5 --instance_sz 215 --tag al_rho069 --overwrite
+    rho069 ins=215 rho=0.693 Succ=0.7605 err=3.08
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5 --instance_sz 239 --tag al_rho088 --overwrite
+    rho088 ins=239 rho=0.882 Succ=0.7480 err=3.39
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5 --instance_sz 271 --tag al_rho113 --overwrite
+    rho113 ins=271 rho=1.134 Succ=0.7505 err=3.41
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5 --instance_sz 303 --tag al_rho139 --overwrite
+    rho139 ins=303 rho=1.386 Succ=0.7452 err=3.38
+$ D:\Anaconda\python.exe run_v1.py --variant baseline --seq coke,car3,board,trucker --max_frames 100 --context 0.5 --instance_sz 343 --tag al_rho170 --overwrite
+    rho170 ins=343 rho=1.701 Succ=0.7524 err=3.30
+
+# 全对齐档位正交重扫（W0 原始权重，4 序列 × 100 帧）
+
+所有档位满足 (instance_sz − 127) % 8 == 0，响应图与输入严格对齐。
+
+## P 臂：rho ≈ 1.134 固定，只改目标像素数
+
+| P | N_cell | context | instance | 响应图 | Success | 中心误差 |
+|---|---|---|---|---|---|---|
+| 45.85 | 5.73 | 0.8848 | 231 | 14×14 | **0.1099** | 61.06 |
+| 63.49 | 7.94 | 0.5001 | 271 | 19×19 | **0.7506** | 3.37 |
+| 66.98 | 8.37 | 0.4480 | 279 | 20×20 | **0.7727** | 3.03 |
+| 70.50 | 8.81 | 0.4007 | 287 | 21×21 | **0.7499** | 3.43 |
+| 74.10 | 9.26 | 0.3570 | 295 | 22×22 | **0.5251** | 6.05 |
+| 77.60 | 9.70 | 0.3183 | 303 | 23×23 | **0.3699** | 7.10 |
+| 95.23 | 11.90 | 0.1668 | 343 | 28×28 | **0.1859** | 7.88 |
+
+## rho 臂：P = 63.5 固定，只改搜索范围
+
+| rho | instance | 搜索/模板面积比 | 响应图 | Success | 中心误差 |
+|---|---|---|---|---|---|
+| 0.693 | 215 | 2.87× | 12×12 | **0.7605** | 3.08 |
+| 0.882 | 239 | 3.54× | 15×15 | **0.7480** | 3.39 |
+| 1.134 | 271 | 4.55× | 19×19 | **0.7505** | 3.41 |
+| 1.386 | 303 | 5.69× | 23×23 | **0.7452** | 3.38 |
+| 1.701 | 343 | 7.29× | 28×28 | **0.7524** | 3.30 |
+
+## 判读
+
+- P 臂极差 **0.6628**，峰值在 P=66.98（N_cell=8.37）
+- rho 臂极差 **0.0153**（搜索面积 2.87× → 7.29×）
+
+已写出 experiments/grid/aligned.md / .csv / .json

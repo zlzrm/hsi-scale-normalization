@@ -1,0 +1,38 @@
+==============================================================================
+[basketball] 100 帧，原生目标 10.7×11.6 px
+  立方体缓存完成 256×463×16  [7.2s]
+Scale Tune:  True
+  s=0.50  cube  128× 232  P_real=  5.54 px  Succ=0.2044  P@20=0.9394  err=6.522  [17s]
+Scale Tune:  True
+  s=1.00  cube  256× 463  P_real= 11.08 px  Succ=0.7119  P@20=1.0000  err=1.417  [10s]
+Scale Tune:  True
+  s=2.00  cube  512× 926  P_real= 22.17 px  Succ=0.6710  P@20=0.9394  err=5.522  [38s]
+==============================================================================
+[rider2] 100 帧，原生目标 9.8×15.1 px
+  立方体缓存完成 256×512×16  [9.5s]
+Scale Tune:  True
+  s=0.50  cube  128× 256  P_real=  6.09 px  Succ=0.1034  P@20=0.8283  err=11.772  [8s]
+Scale Tune:  True
+  s=1.00  cube  256× 512  P_real= 12.19 px  Succ=0.8273  P@20=1.0000  err=0.824  [10s]
+Scale Tune:  True
+  s=2.00  cube  512×1024  P_real= 24.38 px  Succ=0.7759  P@20=1.0000  err=1.883  [37s]
+==============================================================================
+[excavator] 100 帧，原生目标 57.7×83.4 px
+  立方体缓存完成 240×500×16  [7.1s]
+Scale Tune:  True
+  s=0.50  cube  120× 250  P_real= 34.63 px  Succ=0.6946  P@20=1.0000  err=5.385  [8s]
+Scale Tune:  True
+  s=1.00  cube  240× 500  P_real= 69.26 px  Succ=0.6893  P@20=1.0000  err=9.464  [10s]
+Scale Tune:  True
+  s=2.00  cube  480×1000  P_real=138.52 px  Succ=0.6936  P@20=0.3737  err=19.703  [35s]
+==============================================================================
+[hand] 100 帧，原生目标 79.6×107.1 px
+  立方体缓存完成 186×341×16  [4.2s]
+Scale Tune:  True
+  s=0.50  cube   93× 170  P_real= 46.14 px  Succ=0.7042  P@20=1.0000  err=3.213  [8s]
+Scale Tune:  True
+  s=1.00  cube  186× 341  P_real= 92.28 px  Succ=0.7047  P@20=1.0000  err=5.864  [8s]
+Scale Tune:  True
+  s=2.00  cube  372× 682  P_real=184.55 px  Succ=0.7076  P@20=1.0000  err=11.340  [21s]
+
+报告写入 F:\pycharm_project\siamBag_paper\SiamBag_paper\SiamBag_paper\SiamBAG\experiments\grid\degrade.md

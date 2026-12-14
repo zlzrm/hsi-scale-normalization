@@ -1,0 +1,78 @@
+==============================================================================
+[coke] 100 帧，原生目标 27.1×54.2 px
+  立方体缓存完成 207×493×16  [5.3s]
+Scale Tune:  True
+  s=0.40  cube   83× 197  P_real= 15.31 px  Succ=0.7076  P@20=1.0000  err=1.176  [14s]
+Scale Tune:  True
+  s=0.50  cube  104× 246  P_real= 19.14 px  Succ=0.6739  P@20=1.0000  err=1.773  [8s]
+Scale Tune:  True
+  s=0.65  cube  135× 320  P_real= 24.89 px  Succ=0.6546  P@20=1.0000  err=1.907  [8s]
+Scale Tune:  True
+  s=0.80  cube  166× 394  P_real= 30.63 px  Succ=0.6907  P@20=1.0000  err=1.967  [9s]
+Scale Tune:  True
+  s=1.00  cube  207× 493  P_real= 38.29 px  Succ=0.6570  P@20=1.0000  err=2.673  [10s]
+Scale Tune:  True
+  s=1.25  cube  259× 616  P_real= 47.86 px  Succ=0.6344  P@20=1.0000  err=3.893  [14s]
+Scale Tune:  True
+  s=1.60  cube  331× 789  P_real= 61.26 px  Succ=0.6330  P@20=1.0000  err=4.491  [22s]
+Scale Tune:  True
+  s=2.00  cube  414× 986  P_real= 76.57 px  Succ=0.6325  P@20=1.0000  err=5.724  [32s]
+==============================================================================
+[car3] 100 帧，原生目标 68.0×40.0 px
+  立方体缓存完成 256×512×16  [7.2s]
+Scale Tune:  True
+  s=0.40  cube  102× 205  P_real= 20.78 px  Succ=0.7205  P@20=1.0000  err=2.768  [8s]
+Scale Tune:  True
+  s=0.50  cube  128× 256  P_real= 25.98 px  Succ=0.7581  P@20=1.0000  err=3.237  [8s]
+Scale Tune:  True
+  s=0.65  cube  166× 333  P_real= 33.77 px  Succ=0.7696  P@20=1.0000  err=3.861  [9s]
+Scale Tune:  True
+  s=0.80  cube  205× 410  P_real= 41.56 px  Succ=0.7691  P@20=1.0000  err=4.630  [11s]
+Scale Tune:  True
+  s=1.00  cube  256× 512  P_real= 51.95 px  Succ=0.8038  P@20=0.9697  err=5.167  [11s]
+Scale Tune:  True
+  s=1.25  cube  320× 640  P_real= 64.94 px  Succ=0.7528  P@20=0.8889  err=7.073  [18s]
+Scale Tune:  True
+  s=1.60  cube  410× 819  P_real= 83.12 px  Succ=0.7398  P@20=0.8384  err=9.322  [27s]
+Scale Tune:  True
+  s=2.00  cube  512×1024  P_real=103.90 px  Succ=0.7528  P@20=0.8081  err=11.329  [43s]
+==============================================================================
+[board] 100 帧，原生目标 33.7×61.2 px
+  立方体缓存完成 140×277×16  [2.3s]
+Scale Tune:  True
+  s=0.40  cube   56× 111  P_real= 18.15 px  Succ=0.7513  P@20=1.0000  err=1.702  [8s]
+Scale Tune:  True
+  s=0.50  cube   70× 138  P_real= 22.69 px  Succ=0.7436  P@20=1.0000  err=2.239  [7s]
+Scale Tune:  True
+  s=0.65  cube   91× 180  P_real= 29.49 px  Succ=0.7696  P@20=1.0000  err=2.412  [7s]
+Scale Tune:  True
+  s=0.80  cube  112× 222  P_real= 36.30 px  Succ=0.7614  P@20=1.0000  err=3.019  [7s]
+Scale Tune:  True
+  s=1.00  cube  140× 277  P_real= 45.37 px  Succ=0.7725  P@20=1.0000  err=3.873  [8s]
+Scale Tune:  True
+  s=1.25  cube  175× 346  P_real= 56.71 px  Succ=0.7898  P@20=1.0000  err=4.308  [9s]
+Scale Tune:  True
+  s=1.60  cube  224× 443  P_real= 72.59 px  Succ=0.7898  P@20=1.0000  err=5.618  [10s]
+Scale Tune:  True
+  s=2.00  cube  280× 554  P_real= 90.74 px  Succ=0.7932  P@20=1.0000  err=6.822  [13s]
+==============================================================================
+[trucker] 100 帧，原生目标 21.9×23.3 px
+  立方体缓存完成 256×512×16  [7.0s]
+Scale Tune:  True
+  s=0.40  cube  102× 205  P_real=  9.03 px  Succ=0.7128  P@20=1.0000  err=1.001  [8s]
+Scale Tune:  True
+  s=0.50  cube  128× 256  P_real= 11.28 px  Succ=0.7710  P@20=1.0000  err=0.965  [7s]
+Scale Tune:  True
+  s=0.65  cube  166× 333  P_real= 14.67 px  Succ=0.7638  P@20=1.0000  err=1.170  [9s]
+Scale Tune:  True
+  s=0.80  cube  205× 410  P_real= 18.05 px  Succ=0.7629  P@20=1.0000  err=1.483  [10s]
+Scale Tune:  True
+  s=1.00  cube  256× 512  P_real= 22.57 px  Succ=0.7686  P@20=1.0000  err=1.924  [10s]
+Scale Tune:  True
+  s=1.25  cube  320× 640  P_real= 28.21 px  Succ=0.7768  P@20=1.0000  err=2.141  [16s]
+Scale Tune:  True
+  s=1.60  cube  410× 819  P_real= 36.11 px  Succ=0.7850  P@20=1.0000  err=2.489  [26s]
+Scale Tune:  True
+  s=2.00  cube  512×1024  P_real= 45.14 px  Succ=0.7946  P@20=1.0000  err=3.048  [36s]
+
+报告写入 F:\pycharm_project\siamBag_paper\SiamBag_paper\SiamBag_paper\SiamBAG\experiments\grid\degrade.md

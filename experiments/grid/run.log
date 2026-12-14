@@ -1,0 +1,193 @@
+============================================================================================
+P–rho 正交剖面扫描 | 序列=coke,car3,board,trucker | 每序列 100 帧 | 配置数=10
+arm          c   ins       P     rho
+rho      0.500   216   63.50  0.7008
+rho      0.500   241   63.50  0.8976
+rho      0.500   271   63.50  1.1339
+rho      0.500   305   63.50  1.4016
+rho      0.500   343   63.50  1.7008
+P        0.700   247   52.92  1.1338
+P        0.580   260   58.80  1.1309
+P        0.425   283   68.65  1.1362
+P        0.300   307   79.38  1.1337
+center   0.500   271   63.50  1.1339
+============================================================================================
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6691  meanErr=2.1052  FPS=5.8  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=-0.038  [17.0s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.9798  Success=0.8124  meanErr=4.4736  FPS=4.6  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=-0.000  [21.4s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7696  meanErr=4.3241  FPS=10.6  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=-0.070  [9.3s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7778  meanErr=1.8734  FPS=4.7  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=0.007  [20.9s]
+>> rho070 ins=216  P=63.50 rho=0.7008 | Succ=0.7572 P@20=0.9949 err=3.19 fps=6.4
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6546  meanErr=3.1192  FPS=6.2  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=0.127  [15.9s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.9192  Success=0.7715  meanErr=6.0788  FPS=4.5  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=0.069  [21.8s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7470  meanErr=4.1749  FPS=11.8  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=-0.041  [8.4s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7383  meanErr=2.3169  FPS=5.2  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=-0.065  [19.0s]
+>> rho090 ins=241  P=63.50 rho=0.8976 | Succ=0.7279 P@20=0.9798 err=3.92 fps=6.9
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6570  meanErr=2.6726  FPS=7.8  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=0.083  [12.7s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.9697  Success=0.8038  meanErr=5.1672  FPS=5.9  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=0.055  [16.8s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7725  meanErr=3.8726  FPS=11.9  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=-0.090  [8.4s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7686  meanErr=1.9241  FPS=6.4  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=0.006  [15.4s]
+>> rho113 ins=271  P=63.50 rho=1.1339 | Succ=0.7505 P@20=0.9924 err=3.41 fps=8.0
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6609  meanErr=3.0839  FPS=7.2  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=0.049  [13.7s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.9091  Success=0.7763  meanErr=6.1023  FPS=5.9  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=0.063  [16.8s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7350  meanErr=4.0580  FPS=10.4  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=-0.080  [9.5s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7431  meanErr=2.2529  FPS=6.0  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=-0.044  [16.5s]
+>> rho140 ins=305  P=63.50 rho=1.4016 | Succ=0.7288 P@20=0.9773 err=3.87 fps=7.4
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6676  meanErr=2.4833  FPS=6.4  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=0.039  [15.5s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.9596  Success=0.8038  meanErr=4.9069  FPS=5.3  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=0.047  [18.8s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7730  meanErr=3.8555  FPS=8.8  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=-0.080  [11.2s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7653  meanErr=1.9674  FPS=5.6  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=-0.015  [17.8s]
+>> rho170 ins=343  P=63.50 rho=1.7008 | Succ=0.7524 P@20=0.9899 err=3.30 fps=6.5
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=0.2929  Success=0.1871  meanErr=24.2086  FPS=7.4  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=0.213  [13.3s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.0707  Success=0.1222  meanErr=80.3131  FPS=4.6  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=-0.246  [21.3s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=0.8384  Success=0.3771  meanErr=13.8907  FPS=12.8  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=-0.014  [7.7s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6335  meanErr=1.3012  FPS=6.0  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=-0.007  [16.6s]
+>> P529   ins=247  P=52.92 rho=1.1338 | Succ=0.3300 P@20=0.5505 err=29.93 fps=7.7
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=0.9495  Success=0.4478  meanErr=9.1555  FPS=7.0  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=-0.005  [14.2s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.8788  Success=0.6595  meanErr=8.5851  FPS=4.2  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=0.096  [23.4s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6186  meanErr=5.9802  FPS=9.8  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=-0.030  [10.1s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7042  meanErr=2.4920  FPS=4.0  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=-0.013  [24.5s]
+>> P588   ins=260  P=58.80 rho=1.1309 | Succ=0.6075 P@20=0.9571 err=6.55 fps=6.3
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7282  meanErr=4.4412  FPS=4.8  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=-0.042  [20.8s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.8788  Success=0.7638  meanErr=6.9159  FPS=3.8  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=0.047  [26.0s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6907  meanErr=4.0515  FPS=8.4  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=0.039  [11.8s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7104  meanErr=1.9955  FPS=4.3  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=-0.017  [23.1s]
+>> P686   ins=283  P=68.65 rho=1.1362 | Succ=0.7233 P@20=0.9697 err=4.35 fps=5.3
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=0.6970  Success=0.2646  meanErr=14.7078  FPS=6.5  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=0.143  [15.1s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.8384  Success=0.5748  meanErr=8.7161  FPS=4.9  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=0.047  [20.4s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.2097  meanErr=8.7456  FPS=9.6  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=0.088  [10.3s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.3420  meanErr=1.6296  FPS=4.3  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=-0.134  [22.8s]
+>> P794   ins=307  P=79.38 rho=1.1337 | Succ=0.3478 P@20=0.8838 err=8.45 fps=6.3
+------------------------------------------------------------------------------
+[coke] variant=baseline frames=100 bound=(492, 206)
+Scale Tune:  True
+  Precision=1.0000  Success=0.6570  meanErr=2.6726  FPS=5.9  GJR=0.0492  GJR_w=0.0470  corr(GJR,err)=0.083  [16.8s]
+------------------------------------------------------------------------------
+[car3] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=0.9697  Success=0.8038  meanErr=5.1672  FPS=4.2  GJR=0.2380  GJR_w=0.2377  corr(GJR,err)=0.055  [23.5s]
+------------------------------------------------------------------------------
+[board] variant=baseline frames=100 bound=(276, 139)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7725  meanErr=3.8726  FPS=9.6  GJR=0.0051  GJR_w=0.0051  corr(GJR,err)=-0.090  [10.3s]
+------------------------------------------------------------------------------
+[trucker] variant=baseline frames=100 bound=(511, 255)
+Scale Tune:  True
+  Precision=1.0000  Success=0.7686  meanErr=1.9241  FPS=4.3  GJR=0.2229  GJR_w=0.2243  corr(GJR,err)=0.006  [22.8s]
+>> center ins=271  P=63.50 rho=1.1339 | Succ=0.7505 P@20=0.9924 err=3.41 fps=6.0
+
+
+## 判读
+
+- rho 方向 Success 极差：**0.0293**（0.7279 → 0.7572）
+- P 方向 Success 极差：**0.4205**（0.3300 → 0.7505）
+- 比值：P 方向的敏感度是 rho 方向的 **14.3 倍**
+
+已写出: experiments/grid/terrain.md / .csv / .json

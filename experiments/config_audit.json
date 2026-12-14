@@ -1,0 +1,142 @@
+[
+  {
+    "name": "SiamRPN",
+    "backbone": "AlexNet",
+    "venue": "CVPR'18",
+    "raw": {
+      "exemplar": 127,
+      "instance": 287,
+      "context": 0.5,
+      "stride": 8
+    },
+    "geometry": {
+      "P": 63.5,
+      "rho": 1.2598425196850394,
+      "N_cell": 7.9375,
+      "resp": 21,
+      "area_ratio": 5.106888213776427,
+      "cells_total": 441
+    },
+    "source": "https://raw.githubusercontent.com/STVIR/pysot/master/experiments/siamrpn_alex_dwxcorr/config.yaml"
+  },
+  {
+    "name": "SiamRPN++",
+    "backbone": "ResNet-50",
+    "venue": "CVPR'19",
+    "raw": {
+      "exemplar": 127,
+      "instance": 255,
+      "context": 0.5,
+      "stride": 8
+    },
+    "geometry": {
+      "P": 63.5,
+      "rho": 1.0078740157480315,
+      "N_cell": 7.9375,
+      "resp": 17,
+      "area_ratio": 4.031558063116126,
+      "cells_total": 289
+    },
+    "source": "https://raw.githubusercontent.com/STVIR/pysot/master/experiments/siamrpn_r50_l234_dwxcorr/config.yaml"
+  },
+  {
+    "name": "SiamCAR",
+    "backbone": "ResNet-50",
+    "venue": "CVPR'20",
+    "raw": {
+      "exemplar": 127,
+      "instance": 255,
+      "context": 0.5,
+      "stride": 8
+    },
+    "geometry": {
+      "P": 63.5,
+      "rho": 1.0078740157480315,
+      "N_cell": 7.9375,
+      "resp": 17,
+      "area_ratio": 4.031558063116126,
+      "cells_total": 289
+    },
+    "source": "experiments/siamcar_r50/config.yaml"
+  },
+  {
+    "name": "SiamBAN",
+    "backbone": "ResNet-50",
+    "venue": "CVPR'20",
+    "raw": {
+      "exemplar": 127,
+      "instance": 255,
+      "context": 0.5,
+      "stride": 8
+    },
+    "geometry": {
+      "P": 63.5,
+      "rho": 1.0078740157480315,
+      "N_cell": 7.9375,
+      "resp": 17,
+      "area_ratio": 4.031558063116126,
+      "cells_total": 289
+    },
+    "source": "experiments/siamban_r50_l234/config.yaml"
+  },
+  {
+    "name": "SENSE",
+    "backbone": "ResNet-50",
+    "venue": "2023",
+    "raw": {
+      "exemplar": 127,
+      "instance": 255,
+      "context": 0.5,
+      "stride": 8
+    },
+    "geometry": {
+      "P": 63.5,
+      "rho": 1.0078740157480315,
+      "N_cell": 7.9375,
+      "resp": 17,
+      "area_ratio": 4.031558063116126,
+      "cells_total": 289
+    },
+    "source": "experiments/sense_hotc/config.yaml"
+  },
+  {
+    "name": "SiamBAG",
+    "backbone": "AlexNet",
+    "venue": "TGRS'23",
+    "raw": {
+      "exemplar": 127,
+      "instance": 271,
+      "context": 0.5,
+      "stride": 8
+    },
+    "geometry": {
+      "P": 63.5,
+      "rho": 1.1338582677165354,
+      "N_cell": 7.9375,
+      "resp": 19,
+      "area_ratio": 4.553351106702214,
+      "cells_total": 361
+    },
+    "source": "SiamBAG 官方发布版 siambag.py L130-133"
+  },
+  {
+    "name": "SiamBAG (小目标分支)",
+    "backbone": "AlexNet",
+    "venue": "TGRS'23",
+    "raw": {
+      "exemplar": 127,
+      "instance": 287,
+      "context": 0.5,
+      "stride": 8
+    },
+    "geometry": {
+      "P": 63.5,
+      "rho": 1.2598425196850394,
+      "N_cell": 7.9375,
+      "resp": 21,
+      "area_ratio": 5.106888213776427,
+      "cells_total": 441
+    },
+    "source": "siambag.py 内 area_ratio<0.007 时 instance_sz 271->287"
+  }
+]

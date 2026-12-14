@@ -1,0 +1,4 @@
+# Everything the quickstart needs: the four cache-only scripts.
+# The scan scripts additionally need torch, opencv and the SiamBAG release.
+numpy>=1.22
+matplotlib>=3.5

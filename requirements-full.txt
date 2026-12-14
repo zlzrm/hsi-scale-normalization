@@ -1,0 +1,9 @@
+# Full environment: needed by the scan scripts (aligned_scan / geometry_transfer /
+# degradation_scan / eval_report). The quickstart scripts need only requirements.txt.
+numpy>=1.22
+matplotlib>=3.5
+scipy>=1.8
+torch>=1.10
+torchvision>=0.11
+opencv-python>=4.5
+pillow>=9.0
