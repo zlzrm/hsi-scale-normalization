@@ -1,11 +1,11 @@
-# The Cost and Boundary of Scale Normalization
+# Effective Resolution in Hyperspectral Siamese Tracking
 
 Code and measurement records for the manuscript
 
-> **The Cost and Boundary of Scale Normalization: Dissecting Effective Resolution in
-> Local-Correlation Hyperspectral Siamese Trackers**
+> **Effective Resolution in Hyperspectral Siamese Tracking: Plateau, Cliff, and
+> Design Guidance**
 > Li Zhang, Chongqing Preschool Education College.
-> Submitted to *Signal, Image and Video Processing* (Springer).
+> Submitted to *Journal of Electronic Imaging* (SPIE / IS&T).
 
 The study treats one stage of the standard Siamese pipeline — cropping the target
 region with a fixed context ratio and rescaling it to a fixed template size — as a
@@ -139,15 +139,16 @@ of thing that is easy to get wrong: on the first 100 frames the same tracker sco
 ```bibtex
 @article{zhang2026scalenorm,
   author  = {Zhang, Li},
-  title   = {The Cost and Boundary of Scale Normalization: Dissecting Effective
-             Resolution in Local-Correlation Hyperspectral Siamese Trackers},
-  journal = {Signal, Image and Video Processing},
+  title   = {Effective Resolution in Hyperspectral Siamese Tracking: Plateau,
+             Cliff, and Design Guidance},
+  journal = {Journal of Electronic Imaging},
   year    = {2026},
   note    = {under review}
 }
 ```
 
-## Licence
+## License
 
-MIT for the code in this repository (`LICENSE`). It does not extend to SiamBAG,
-HOT2020 or any third-party component, which keep their own terms.
+MIT for the code in this repository (`LICENSE`). The license does not extend to
+SiamBAG, HOT2020 or any other third-party component, none of which is
+redistributed here; they keep their own terms.
