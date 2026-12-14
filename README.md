@@ -1,16 +1,12 @@
 # Effective Resolution in Hyperspectral Siamese Tracking
 
-Code and measurement records for the manuscript
+Code and measurement records for the manuscript.
 
-> **Effective Resolution in Hyperspectral Siamese Tracking: Plateau, Cliff, and
-> Design Guidance**
-> Li Zhang, Chongqing Preschool Education College.
-> Submitted to *Journal of Electronic Imaging* (SPIE / IS&T).
-
-The study treats one stage of the standard Siamese pipeline — cropping the target
-region with a fixed context ratio and rescaling it to a fixed template size — as a
-**design variable** rather than a fixed given, and measures what it costs. It is an
-audit of a single released implementation (SiamBAG), not a leaderboard entry.
+This repository holds the measurement, audit and figure-generation scripts,
+together with the per-sequence JSON records, that reproduce every table and
+figure of the accompanying manuscript from committed data. No dataset download
+and no trained weights are required. If you use this code or these records,
+please cite the accompanying manuscript.
 
 ---
 
@@ -133,19 +129,6 @@ of thing that is easy to get wrong: on the first 100 frames the same tracker sco
 0.7506, against 0.6175 over full sequences.
 
 ---
-
-## Citing
-
-```bibtex
-@article{zhang2026scalenorm,
-  author  = {Zhang, Li},
-  title   = {Effective Resolution in Hyperspectral Siamese Tracking: Plateau,
-             Cliff, and Design Guidance},
-  journal = {Journal of Electronic Imaging},
-  year    = {2026},
-  note    = {under review}
-}
-```
 
 ## License
 
